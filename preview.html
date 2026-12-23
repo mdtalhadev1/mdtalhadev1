@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M. Talha — Engineering portfolio</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--bg:#211c18;--ink:#f1e7da;--muted:#cbbeb1;--accent:#e88949;--rule:#685c51}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.48 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1000px;margin:auto;padding:40px 64px 70px} a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+header{display:flex;align-items:center;gap:24px;font-size:13px;letter-spacing:.025em;color:var(--muted);margin-bottom:48px}header .rule{height:1px;background:var(--rule);flex:1}
+section{margin:64px 0 0} h1,h2,h3,p{margin:0} h1{font-size:clamp(40px,6.8vw,72px);letter-spacing:-.055em;line-height:1.03;font-weight:760} h2{font-size:clamp(26px,3.7vw,35px);letter-spacing:-.035em;line-height:1.15;margin-bottom:26px}h3{font-size:21px;line-height:1.2;letter-spacing:-.025em}p{margin-top:7px;color:var(--muted)} img{display:block;width:100%;height:auto}
+.hero{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:32px;margin-top:0}.hero h2{font-size:clamp(17px,2.2vw,23px);color:var(--accent);margin:12px 0 16px;letter-spacing:-.02em}.hero p{font-size:18px;color:var(--ink)}.hero img{width:100%;object-fit:cover;aspect-ratio:1.1}
+.accent{display:block;width:38px;height:2px;background:var(--accent);margin-top:24px}
+.focus{display:grid;grid-template-columns:1fr 1fr;gap:0}.focus article{padding:22px 22px 25px 0;border-bottom:1px solid var(--rule)}.focus article:nth-child(even){padding-left:28px;border-left:1px solid var(--rule)}.focus article:nth-child(n+3){border-bottom:0}.focus article p{max-width:290px}
+.feature{display:grid;grid-template-columns:.86fr 1.14fr;gap:30px;align-items:center}.feature h2{font-size:43px;color:var(--accent);margin-bottom:13px}.feature p{font-size:17px;color:var(--ink)}.feature img{aspect-ratio:1.8;object-fit:cover}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;text-align:center;margin-top:33px}.steps div{position:relative;padding:25px 10px 0;font-size:15px}.steps div:before{content:"";position:absolute;height:1px;background:var(--rule);left:0;right:0;top:6px}.steps div:first-child:before{left:50%}.steps div:last-child:before{right:50%}.steps div:after{content:"";position:absolute;top:0;left:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:30px 32px}.project{display:grid;grid-template-columns:1fr .9fr;gap:15px;align-items:center}.project img{aspect-ratio:1.45;object-fit:cover}.project .copy{border-left:2px solid var(--accent);padding-left:12px}.project h3 a{color:var(--ink)}.project p{font-size:14px;line-height:1.45}
+.tools{display:grid;grid-template-columns:120px 1fr;gap:28px;align-items:baseline}.tools h2{margin:0}.tools p{margin:0;padding-left:22px;border-left:1px solid var(--accent)}
+.activity img{display:block;width:100%;margin-top:20px}.activity img[hidden]{display:none}.activity-links{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px}.activity-links a{font-weight:600}footer{border-top:1px solid var(--rule);margin-top:48px;padding-top:26px;color:var(--ink)}
+@media(max-width:720px){main{padding:30px 26px 48px} section{margin-top:45px}.hero{grid-template-columns:1fr 1fr;gap:18px}.hero p{font-size:16px}.projects{gap:25px}.project{display:block}.project img{margin-bottom:12px}.project .copy{padding-left:10px}.feature{gap:20px}.feature h2{font-size:32px}.focus article:nth-child(even){padding-left:16px}.tools{grid-template-columns:1fr;gap:12px}.tools p{padding-left:0;border:0}.steps div{font-size:13px;padding-inline:4px}}
+@media(max-width:420px){.hero,.feature{grid-template-columns:1fr}.hero img{max-height:230px;object-fit:cover}.focus{grid-template-columns:1fr}.focus article:nth-child(even){border-left:0;padding-left:0}.focus article:nth-child(3){border-bottom:1px solid var(--rule)}.project h3{font-size:19px}.projects{gap:24px 18px}}
+</style>
+</head><body><main>
+<header><span>mdtalhadev1 / README.md</span><span class="rule"></span><a href="https://github.com/mdtalhadev1">GitHub ↗</a></header>
+<section class="hero"><div><h1>M. Talha</h1><h2>Agentic AI Engineer / Backend Developer</h2><p>I build agentic AI systems and backend services that solve real problems with reliability and scale.</p><span class="accent"></span></div><img src="assets/hero.jpg" alt="Interlocking industrial compute modules"></section>
+<section><h2>Engineering focus</h2><div class="focus"><article><h3>Agentic AI</h3><p>Tool use, planning, and context management.</p></article><article><h3>Backend</h3><p>APIs, data modeling, authentication, and transactions.</p></article><article><h3>Applied AI</h3><p>RAG, structured outputs, and reliable integrations.</p></article><article><h3>Infrastructure</h3><p>Model gateways, deployments, observability, and reliability.</p></article></div></section>
+<section><div class="feature"><div><h2>Aurum AI</h2><p>A hospitality AI concierge that works with live availability, pricing, knowledge retrieval, and approval-gated bookings.</p><span class="accent"></span></div><img src="assets/aurum.jpg" alt="Aurum AI trip planning cards"></div><div class="steps"><div>Guest request</div><div>Planning agent</div><div>Live availability<br>&amp; pricing</div><div>Approval-gated<br>booking</div></div></section>
+<section><h2>Selected projects</h2><div class="projects">
+<article class="project"><a href="https://psx-desk-official.vercel.app/"><img src="assets/psx-desk.jpg" alt="Market chart"></a><div class="copy"><h3><a href="https://psx-desk-official.vercel.app/">PSX Desk</a></h3><p>Live PSX market research.</p></div></article>
+<article class="project"><a href="https://killswitch-umber.vercel.app/"><img src="assets/killswitch.jpg" alt="Trial deadline calendar"></a><div class="copy"><h3><a href="https://killswitch-umber.vercel.app/">KillSwitch</a></h3><p>Free-trial tracking and direct cancel links.</p></div></article>
+<article class="project"><a href="https://snaprecall-pk.vercel.app/"><img src="assets/snaprecall.jpg" alt="Image archive prints"></a><div class="copy"><h3><a href="https://snaprecall-pk.vercel.app/">SnapRecall</a></h3><p>Private screenshot search.</p></div></article>
+<article class="project"><a href="https://tax-dastak.vercel.app/"><img src="assets/taxdastak.jpg" alt="Tax document in filing tray"></a><div class="copy"><h3><a href="https://tax-dastak.vercel.app/">TaxDastak</a></h3><p>Local-first tax filing for Pakistani freelancers.</p></div></article>
+</div></section>
+<section class="tools"><h2>Tools</h2><p>LangGraph, MCP, GPT-OSS, TypeScript, NestJS, PostgreSQL, Supabase, Vercel</p></section>
+<section class="activity"><h2>GitHub activity</h2><img id="stats" hidden alt="Actual GitHub statistics and contribution streak"><img id="snake" hidden alt="Animated snake over actual GitHub contributions"><div class="activity-links"><a href="https://github.com/mdtalhadev1">View GitHub activity ↗</a></div></section>
+<footer><strong>Open to remote engineering roles.</strong> Available for collaborations.</footer>
+</main><script>
+for(const [id,path] of [['stats','assets/activity-dark.svg'],['snake','assets/snake-dark.svg']]){
+ const image=document.getElementById(id);image.onload=()=>{image.hidden=false};image.onerror=()=>{image.hidden=true};image.src=path;
+}
+</script></body></html>
