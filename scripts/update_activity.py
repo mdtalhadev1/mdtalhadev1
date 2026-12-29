@@ -1,4 +1,4 @@
-    else:
+else:
         note = "Public repo histories · Add owner token for combined totals"
     t(24,379,note,10,muted)
     t(747,379,"Less",10,muted)
